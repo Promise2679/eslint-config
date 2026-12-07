@@ -1,7 +1,7 @@
 {
   "name": "@promise2/eslint-config",
   "type": "module",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "license": "MIT",
   "author": "Promise2679",
   "description": "ESLint config used by Promise2679",

@@ -13,8 +13,7 @@
     "typecheck": "tsc --noEmit",
     "typegen": "jiti scripts/typegen.ts",
     "preview": "config-inspector",
-    "prepare": "simple-git-hooks",
-    "postversion": "git push"
+    "prepare": "simple-git-hooks"
   },
   "engines": {
     "node": "^22.22.2 || >=24.15.0"

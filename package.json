@@ -60,7 +60,6 @@
     "eslint-config-prettier": "catalog:lint",
     "eslint-plugin-better-tailwindcss": "catalog:",
     "eslint-plugin-import-x": "catalog:",
-    "eslint-plugin-perfectionist": "catalog:",
     "eslint-plugin-prettier": "catalog:",
     "eslint-plugin-regexp": "catalog:",
     "eslint-plugin-simple-import-sort": "catalog:",

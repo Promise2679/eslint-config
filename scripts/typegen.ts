@@ -5,10 +5,9 @@ import promise from '../src'
 
 const configs = (await promise({
   enable: {
-    sort: true,
     tailwindcss: true,
     vue: true
   }
 })) as Linter.Config[]
 
-await typegen(configs, { dtsPath: 'src/typegen.d.ts' })
+typegen(configs, { dtsPath: 'src/typegen.d.ts' })

@@ -4,7 +4,7 @@
 
 ## 特性
 
-- **插件集成** — 集成了 12 个常用 ESLint 插件，覆盖代码质量、排序、格式化、框架规则等维度，无需逐个配置
+- **插件集成** — 集成了 11 个常用 ESLint 插件，覆盖代码质量、排序、格式化、框架规则等维度，无需逐个配置
 - **实战打磨** — 规则设计基于真实项目使用反馈持续调整，在严格与实用之间取得平衡
 - **环境自动检测** — 通过 `local-pkg` 自动检测项目依赖，智能启用 TypeScript、Vue、Tailwind CSS 等相关规则，零配置即可使用
 
@@ -13,8 +13,6 @@
 ```shell
 pnpm add -D eslint jiti @promise2/eslint-config
 ```
-
-> 如果使用 Bun 运行时或 node 版本 >=24 则不需要安装 `jiti`
 
 在项目根目录创建 `eslint.config.ts`：
 
@@ -34,7 +32,7 @@ export default promise()
 | TypeScript | `@typescript-eslint/eslint-plugin` |
 | 框架 | `eslint-plugin-vue` |
 | 样式 | `eslint-plugin-better-tailwindcss` |
-| 导入排序 | `eslint-plugin-perfectionist`、`eslint-plugin-simple-import-sort` |
+| 导入排序 | `eslint-plugin-simple-import-sort` |
 | 导入规范 | `eslint-plugin-import-x` |
 | 格式化 | `eslint-plugin-prettier`、`eslint-config-prettier` |
 | 其他 | `eslint-plugin-yml` |
@@ -56,9 +54,6 @@ import promise from '@promise2/eslint-config'
 
 export default promise({
     enable: {
-        // 导入排序策略：'perfectionist'（默认）| 'simple-import-sort' | boolean
-        // 为 true 会同时启用，用于测试，不建议实际使用
-        sort: 'perfectionist',
         // Prettier 配置：boolean 或 PrettierOptions 对象，详见 https://prettier.io/docs/options
         prettier: true
     },
@@ -78,7 +73,6 @@ export default promise({
 | `ts` | `boolean` | 自动检测 | TypeScript 规则 |
 | `vue` | `boolean` | 自动检测 | Vue 规则 |
 | `tailwindcss` | `boolean` | 自动检测 | Tailwind CSS 规则 |
-| `sort` | `'perfectionist'` \| `'simple-import-sort'` \| `boolean` | `'perfectionist'` | 导入排序策略 |
 | `prettier` | `boolean` \| `PrettierOptions` | `true` | Prettier 格式化 |
 
 ## License

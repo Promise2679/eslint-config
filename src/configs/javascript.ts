@@ -1,9 +1,8 @@
 import eslintJS from '@eslint/js'
 import globals from 'globals'
 
-import type { ConfigFn } from '../types'
-
 import { GLOB_JS, GLOB_JSX, GLOB_TS, GLOB_TSX, GLOB_VUE } from '../globs'
+import type { ConfigFn } from '../types'
 
 const javascript: ConfigFn = () => ({
   files: [GLOB_JS, GLOB_TS, GLOB_JSX, GLOB_TSX, GLOB_VUE],

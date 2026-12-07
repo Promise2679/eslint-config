@@ -1,8 +1,7 @@
 import unicornPlugin from 'eslint-plugin-unicorn'
 
-import type { ConfigFn, RulesTable } from '../types'
-
 import { GLOB_JS, GLOB_JSX, GLOB_TS, GLOB_TSX, GLOB_VUE } from '../globs'
+import type { ConfigFn, RulesTable } from '../types'
 import { gateRules } from '../utils'
 
 const rulesTable: RulesTable = {

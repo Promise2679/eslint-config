@@ -26,26 +26,26 @@ export default promise()
 
 ## 集成插件
 
-| 类别 | 插件 |
-|------|------|
-| 基础 | `@eslint/js`、`eslint-plugin-unicorn` |
-| TypeScript | `@typescript-eslint/eslint-plugin` |
-| 框架 | `eslint-plugin-vue` |
-| 样式 | `eslint-plugin-better-tailwindcss` |
-| 导入排序 | `eslint-plugin-simple-import-sort` |
-| 导入规范 | `eslint-plugin-import-x` |
-| 格式化 | `eslint-plugin-prettier`、`eslint-config-prettier` |
-| 其他 | `eslint-plugin-yml` |
+| 类别       | 插件                                              |
+|------------|---------------------------------------------------|
+| 基础       | `@eslint/js`、`eslint-plugin-unicorn`              |
+| TypeScript | `@typescript-eslint/eslint-plugin`                |
+| 框架       | `eslint-plugin-vue`                               |
+| 样式       | `eslint-plugin-better-tailwindcss`                |
+| 导入排序   | `eslint-plugin-simple-import-sort`                |
+| 导入规范   | `eslint-plugin-import-x`                          |
+| 格式化     | `eslint-plugin-prettier`、`eslint-config-prettier` |
+| 其他       | `eslint-plugin-yml`                               |
 
 ## 自动检测
 
 以下依赖会被自动检测，无需手动启用：
 
-| 依赖 | 检测条件 | 启用规则 |
-|------|----------|----------|
-| TypeScript | 安装了 `typescript` | TypeScript 严格类型检查规则 |
-| Vue | 安装了 `vue` 或 `nuxt` | Vue 推荐规则 |
-| Tailwind CSS | 安装了 `tailwindcss` | Tailwind CSS 规则 |
+| 依赖         | 检测条件               | 启用规则                    |
+|--------------|------------------------|-----------------------------|
+| TypeScript   | 安装了 `typescript`    | TypeScript 严格类型检查规则 |
+| Vue          | 安装了 `vue` 或 `nuxt` | Vue 推荐规则                |
+| Tailwind CSS | 安装了 `tailwindcss`   | Tailwind CSS 规则           |
 
 ## 自定义配置
 
@@ -68,12 +68,12 @@ export default promise({
 
 ### `enable` 选项说明
 
-| 选项 | 类型 | 默认值 | 说明 |
-|------|------|--------|------|
-| `ts` | `boolean` | 自动检测 | TypeScript 规则 |
-| `vue` | `boolean` | 自动检测 | Vue 规则 |
-| `tailwindcss` | `boolean` | 自动检测 | Tailwind CSS 规则 |
-| `prettier` | `boolean` \| `PrettierOptions` | `true` | Prettier 格式化 |
+| 选项          | 类型                           | 默认值   | 说明              |
+|---------------|--------------------------------|----------|-------------------|
+| `ts`          | `boolean`                      | 自动检测 | TypeScript 规则   |
+| `vue`         | `boolean`                      | 自动检测 | Vue 规则          |
+| `tailwindcss` | `boolean`                      | 自动检测 | Tailwind CSS 规则 |
+| `prettier`    | `boolean` \| `PrettierOptions` | `true`   | Prettier 格式化   |
 
 ## License
 
